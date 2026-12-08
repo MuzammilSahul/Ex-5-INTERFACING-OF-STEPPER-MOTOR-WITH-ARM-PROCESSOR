@@ -59,6 +59,10 @@ Delay.h, stdutils.h, gp
 ## PROGRAM
 
 ## OUTPUT
+## OUTPUT
+
+<img width="789" height="421" alt="image" src="https://github.com/user-attachments/assets/a7115cb5-fd3e-4818-8900-4eeceac48ba7" />
+<img width="693" height="148" alt="image" src="https://github.com/user-attachments/assets/91c2283c-4125-4def-8640-239384eb548f" />
 
 ## RESULT: 
 Thus interfacing STEPPER MOTOR with ARM processor LPC1768 is verified.
